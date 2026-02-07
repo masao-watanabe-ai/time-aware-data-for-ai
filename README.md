@@ -1,10 +1,3 @@
-## About This Document
-
-This repository contains generalized and abstracted design notes
-based on real-world system development experience.
-All examples are intentionally anonymized.
-This is not a production implementation.
-
 # Time-Aware Decisions  
 ## Designing AI and Decision Systems with Bitemporal Databases
 
@@ -149,3 +142,11 @@ and long-term reuse of intellectual assets.
 This document positions bitemporal databases
 as a core design principle
 for AI systems operating in domains where explanations matter.
+
+## About This Document
+
+This repository contains generalized and abstracted design notes
+based on real-world system development experience.
+All examples are intentionally anonymized.
+This is not a production implementation.
+
